@@ -1,0 +1,11 @@
+[t8]
+FileName1=t8.htm
+URL1=https://petstore.octoperf.com/actions/Catalog.action;jsessionid=6E11C896F0F9A0C01F1A9439995B3E67?viewCategory=&categoryId=FISH
+Total=1
+RequestHeaderFile=t8_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t8_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_8.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

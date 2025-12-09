@@ -1,0 +1,13 @@
+[t10]
+FileName1=t10.htm
+URL1=https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1
+Total=2
+RequestHeaderFile=t10_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t10_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_10.xml
+FileName2=t10_fish1.gif
+URL2=https://petstore.octoperf.com/images/fish1.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

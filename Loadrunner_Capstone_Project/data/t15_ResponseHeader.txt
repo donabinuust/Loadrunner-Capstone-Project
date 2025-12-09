@@ -1,0 +1,9 @@
+HTTP/1.1 200 
+Date: Tue, 09 Dec 2025 06:49:08 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 5352
+Connection: keep-alive
+Set-Cookie: JSESSIONID=0C922424CED2C4200B23E4D917FEC9D8; Path=/; HttpOnly
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

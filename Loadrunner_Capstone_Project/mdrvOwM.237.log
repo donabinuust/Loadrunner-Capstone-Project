@@ -1,0 +1,189 @@
+Logout.c(9):     :method = GET
+Logout.c(9):     :scheme = https
+Logout.c(9):     :path = /actions/Catalog.action
+Logout.c(9):     :authority = petstore.octoperf.com
+Logout.c(9):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+Logout.c(9):     Accept-Language = en-GB,en;q=0.9
+Logout.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+Logout.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+Logout.c(9):     Accept-Encoding = gzip, deflate
+Logout.c(9):     Accept = */*
+Logout.c(9):     cookie = JSESSIONID=21432991C98AB921337BA7D86A0D3C5E
+Logout.c(9): t=334209ms: 300-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=112)
+Logout.c(9):     HTTP/2.0 200\r\n
+Logout.c(9):     Status: 200\r\n
+Logout.c(9):     date: Tue, 09 Dec 2025 10:02:35 GMT\r\n
+Logout.c(9):     content-type: text/html;charset=UTF-8\r\n
+Logout.c(9):     content-length: 4736\r\n
+Logout.c(9):     set-cookie: JSESSIONID=CDB79297BFA3476A5FFBBBABD37AA027; Path=/; HttpOnly\r\n
+Logout.c(9):     content-language: en-US\r\n
+Logout.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+Logout.c(9):     \r\n
+Logout.c(9): t=334209ms: 3881-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=112)
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+Logout.c(9):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+Logout.c(9):     \n
+Logout.c(9):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+Logout.c(9):     \n
+Logout.c(9):     <head>\n
+Logout.c(9):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+Logout.c(9):     \tmedia="screen" />\n
+Logout.c(9):     \n
+Logout.c(9):     <meta name="generator"\n
+Logout.c(9):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+Logout.c(9):     <title>JPetStore Demo</title>\n
+Logout.c(9):     <meta content="text/html; charset=windows-1252"\n
+Logout.c(9):     \thttp-equiv="Content-Type" />\n
+Logout.c(9):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+Logout.c(9):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+Logout.c(9):     <meta http-equiv="expires" content="0" />\n
+Logout.c(9):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+Logout.c(9):     <meta http-equiv="Pragma" content="no-cache" />\n
+Logout.c(9):     </head>\n
+Logout.c(9):     \n
+Logout.c(9):     <body>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Header">\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Logo">\n
+Logout.c(9):     <div id="LogoContent">\n
+Logout.c(9):     &nbsp;\n
+Logout.c(9):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Menu">\n
+Logout.c(9):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+Logout.c(9):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+Logout.c(9):      /> \n
+Logout.c(9):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+Logout.c(9):        <img align="middle" src="../images/separator.gif" /> <a\n
+Logout.c(9):     \thref="../help.html">?</a></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Search">\n
+Logout.c(9):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+Logout.c(9):     \t<input size="14" name="keyword" type="text" />\n
+Logout.c(9):     \t<input name="searchProducts" type="submit" value="Search" />\n
+Logout.c(9):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="cyegi8jbbMLRIV9
+Logout.c(9):     ce1aWosp4FvYmiXGqujTxss85CzCisURWp5jloUHwsFVAIAhb3By4UwFFRQohRPTsuPdzmWlVfJLRwszE" /><inpu
+Logout.c(9):     t type="hidden" name="__fp" value="6uGenVx0ED8RpQQWIRo2G_lbvjq86H6Ruay5UjZMHSy7yAnG--TCeDq
+Logout.c(9):     w9SWd-ny4" /></div></form></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+Logout.c(9):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+Logout.c(9):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+Logout.c(9):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+Logout.c(9):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+Logout.c(9):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+Logout.c(9):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+Logout.c(9):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+Logout.c(9):     a></div>\n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Content">\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Welcome">\n
+Logout.c(9):     <div id="WelcomeContent"></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Main">\n
+Logout.c(9):     <div id="Sidebar">\n
+Logout.c(9):     <div id="SidebarContent"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FIS
+Logout.c(9):     H"><img src="../images/fish_icon.gif" /></a> <br />\n
+Logout.c(9):     Saltwater, Freshwater <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/do
+Logout.c(9):     gs_icon.gif" /></a> <br />\n
+Logout.c(9):     Various Breeds <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img src="../images/ca
+Logout.c(9):     ts_icon.gif" /></a> <br />\n
+Logout.c(9):     Various Breeds, Exotic Varieties <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES"><img src="../image
+Logout.c(9):     s/reptiles_icon.gif" /></a> <br />\n
+Logout.c(9):     Lizards, Turtles, Snakes <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/b
+Logout.c(9):     irds_icon.gif" /></a> <br />\n
+Logout.c(9):     Exotic Varieties</div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="MainImage">\n
+Logout.c(9):     <div id="MainImageContent">\n
+Logout.c(9):       <map name="estoremap">\n
+Logout.c(9):     \t<area alt="Birds" coords="72,2,280,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Fish" coords="2,180,72,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=FISH" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Dogs" coords="60,250,130,320"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=DOGS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Reptiles" coords="140,270,210,340"
+Logout.c(9): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/fish_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/dogs_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/cats_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/reptiles_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/birds_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): t=334215ms: 855-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=112)
+Logout.c(9):     \n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=REPTILES" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Cats" coords="225,240,295,310"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=CATS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Birds" coords="280,180,350,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Logout.c(9):       </map>\n
+Logout.c(9):       <img height="355" src="../images/splash.gif" align="middle"\n
+Logout.c(9):     \tusemap="#estoremap" width="350" /></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Separator">&nbsp;</div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="CTA">\n
+Logout.c(9):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Footer">\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="PoweredBy">\n
+Logout.c(9):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+Logout.c(9):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+Logout.c(9):     /a>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Banner"></div>\n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     </body>\n
+Logout.c(9):     </html>\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9): Resource "https://petstore.octoperf.com/images/splash.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): web_url("Account.action_2") was successful, 4736 body bytes, 518 header bytes  	[MsgId: MMSG-26386]
+Logout.c(18): Notify: Transaction "click_logout" ended with a "Pass" status (Duration: 0.2909 Wasted Time: 0.0000).	[MsgId: MMSG-16871]
+Ending action Logout.	[MsgId: MMSG-15918]
+Action was aborted.	[MsgId: MMSG-10694]
+Ending Vuser...	[MsgId: MMSG-15966]
+Starting action vuser_end.	[MsgId: MMSG-15919]
+Ending action vuser_end.	[MsgId: MMSG-15918]
+Vuser Terminated.	[MsgId: MMSG-15963]
+Vuser 19 (thread 5220), ended OK."	[MsgId: MMSG-10695]
